@@ -1,10 +1,13 @@
 Puntos a realizar:
 
+GENERALES:
+1) Agregar isologo en FAICON
+
 INDEX:
-1) Color de fondo ok o poner un poco más oscuro?
-2) esperando que Agos envié el logo animado (gif) sin fondo blanco
-3) agregar enlace al Drive con el CATÁLOGO
+2) Color de fondo ok o poner un poco más oscuro?
+3) esperando que Agos envié el logo animado (gif) sin fondo blanco
+4) agregar enlace al Drive con el CATÁLOGO
 
 FOOTER:
-4) cuál es el perfil de FB?
-5) centrar verticalmente el texto.
+5) cuál es el perfil de FB?
+6) centrar verticalmente el texto.
